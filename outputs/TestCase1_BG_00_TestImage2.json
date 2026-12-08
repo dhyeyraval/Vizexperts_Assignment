@@ -1,0 +1,607 @@
+{
+  "case": "TestCase1",
+  "physical_image": "BG_00_TestImage2.png",
+  "cad_bbox": [
+    1243,
+    192,
+    3075,
+    2121
+  ],
+  "physical_bbox": [
+    1243,
+    192,
+    3075,
+    2121
+  ],
+  "transform": null,
+  "alignment": "none; identical CAD and physical pixel coordinates assumed",
+  "summary": {
+    "PRESENT": 13,
+    "ABSENT": 0,
+    "UNCERTAIN": 1,
+    "UNLOCALIZED": 18
+  },
+  "thresholds": {
+    "hog_present": 0.85,
+    "shape_present_max_distance": 0.5,
+    "minimum_component_area_fraction": 0.0001,
+    "minimum_area_fraction_for_absence": 0.002,
+    "border_uncertainty_fraction": 0.03
+  },
+  "warning": "Prototype decisions only. This version assumes exact pixel alignment between CAD and physical images. Validate this assumption and thresholds on additional labelled assemblies.",
+  "components": [
+    {
+      "name": "side_cover",
+      "stencil_value": 1,
+      "mask_pixel_count": 4333,
+      "largest_connected_region_pixels": 181,
+      "cad_component_bbox": [
+        2060,
+        454,
+        2061,
+        635
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "box",
+      "stencil_value": 2,
+      "mask_pixel_count": 2672169,
+      "largest_connected_region_pixels": 2672169,
+      "cad_component_bbox": [
+        1254,
+        193,
+        3075,
+        2121
+      ],
+      "projected_bbox": [
+        1254,
+        193,
+        3075,
+        2121
+      ],
+      "hog_similarity": 0.7773,
+      "best_shape_distance": 0.0889,
+      "cad_area_fraction": 0.75615,
+      "near_assembly_border": true,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "slanted_plate",
+      "stencil_value": 3,
+      "mask_pixel_count": 358,
+      "largest_connected_region_pixels": 12,
+      "cad_component_bbox": [
+        1549,
+        1176,
+        1561,
+        1177
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "small_washer_2",
+      "stencil_value": 4,
+      "mask_pixel_count": 700,
+      "largest_connected_region_pixels": 23,
+      "cad_component_bbox": [
+        1719,
+        2027,
+        1740,
+        2050
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "small_washer_1",
+      "stencil_value": 5,
+      "mask_pixel_count": 531,
+      "largest_connected_region_pixels": 28,
+      "cad_component_bbox": [
+        2039,
+        1529,
+        2040,
+        1557
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "large_washer_5",
+      "stencil_value": 6,
+      "mask_pixel_count": 14443,
+      "largest_connected_region_pixels": 13905,
+      "cad_component_bbox": [
+        1517,
+        1897,
+        1751,
+        2056
+      ],
+      "projected_bbox": [
+        1517,
+        1897,
+        1751,
+        2056
+      ],
+      "hog_similarity": 0.8822,
+      "best_shape_distance": 1.8337,
+      "cad_area_fraction": 0.00393,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "large_washer_4",
+      "stencil_value": 7,
+      "mask_pixel_count": 25535,
+      "largest_connected_region_pixels": 25289,
+      "cad_component_bbox": [
+        1405,
+        919,
+        1689,
+        1176
+      ],
+      "projected_bbox": [
+        1405,
+        919,
+        1689,
+        1176
+      ],
+      "hog_similarity": 0.9125,
+      "best_shape_distance": 1.5914,
+      "cad_area_fraction": 0.00716,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "large_washer_3",
+      "stencil_value": 8,
+      "mask_pixel_count": 12775,
+      "largest_connected_region_pixels": 12537,
+      "cad_component_bbox": [
+        2553,
+        1851,
+        2782,
+        2025
+      ],
+      "projected_bbox": [
+        2553,
+        1851,
+        2782,
+        2025
+      ],
+      "hog_similarity": 0.8865,
+      "best_shape_distance": 3.1366,
+      "cad_area_fraction": 0.00355,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "large_washer_2",
+      "stencil_value": 9,
+      "mask_pixel_count": 17200,
+      "largest_connected_region_pixels": 17071,
+      "cad_component_bbox": [
+        2040,
+        1433,
+        2291,
+        1642
+      ],
+      "projected_bbox": [
+        2040,
+        1433,
+        2291,
+        1642
+      ],
+      "hog_similarity": 0.9121,
+      "best_shape_distance": 1.7042,
+      "cad_area_fraction": 0.00483,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "large_washer_1",
+      "stencil_value": 10,
+      "mask_pixel_count": 23418,
+      "largest_connected_region_pixels": 23418,
+      "cad_component_bbox": [
+        2658,
+        879,
+        2935,
+        1134
+      ],
+      "projected_bbox": [
+        2658,
+        879,
+        2935,
+        1134
+      ],
+      "hog_similarity": 0.8756,
+      "best_shape_distance": 1.7459,
+      "cad_area_fraction": 0.00663,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "M10_nuts_5",
+      "stencil_value": 11,
+      "mask_pixel_count": 291,
+      "largest_connected_region_pixels": 17,
+      "cad_component_bbox": [
+        1712,
+        1968,
+        1713,
+        1985
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M10_nuts_4",
+      "stencil_value": 12,
+      "mask_pixel_count": 211,
+      "largest_connected_region_pixels": 10,
+      "cad_component_bbox": [
+        2595,
+        634,
+        2605,
+        635
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M10_nuts_3",
+      "stencil_value": 13,
+      "mask_pixel_count": 199,
+      "largest_connected_region_pixels": 27,
+      "cad_component_bbox": [
+        1243,
+        918,
+        1244,
+        945
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M10_nuts_2",
+      "stencil_value": 14,
+      "mask_pixel_count": 72,
+      "largest_connected_region_pixels": 4,
+      "cad_component_bbox": [
+        1572,
+        2068,
+        1576,
+        2071
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M10_nuts_1",
+      "stencil_value": 15,
+      "mask_pixel_count": 105,
+      "largest_connected_region_pixels": 4,
+      "cad_component_bbox": [
+        2706,
+        1892,
+        2710,
+        1894
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M8_nuts_3",
+      "stencil_value": 16,
+      "mask_pixel_count": 6916,
+      "largest_connected_region_pixels": 6480,
+      "cad_component_bbox": [
+        2576,
+        634,
+        2648,
+        745
+      ],
+      "projected_bbox": [
+        2576,
+        634,
+        2648,
+        745
+      ],
+      "hog_similarity": 0.7741,
+      "best_shape_distance": 0.082,
+      "cad_area_fraction": 0.00183,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "M8_nuts_6",
+      "stencil_value": 17,
+      "mask_pixel_count": 267,
+      "largest_connected_region_pixels": 7,
+      "cad_component_bbox": [
+        2800,
+        1124,
+        2807,
+        1125
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M8_nuts_5",
+      "stencil_value": 18,
+      "mask_pixel_count": 114,
+      "largest_connected_region_pixels": 5,
+      "cad_component_bbox": [
+        2863,
+        1104,
+        2868,
+        1109
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M8_nuts_4",
+      "stencil_value": 19,
+      "mask_pixel_count": 84,
+      "largest_connected_region_pixels": 3,
+      "cad_component_bbox": [
+        2146,
+        1480,
+        2149,
+        1481
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M8_nuts_1",
+      "stencil_value": 20,
+      "mask_pixel_count": 394,
+      "largest_connected_region_pixels": 24,
+      "cad_component_bbox": [
+        2776,
+        1124,
+        2800,
+        1125
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "M8_nuts_2",
+      "stencil_value": 21,
+      "mask_pixel_count": 109,
+      "largest_connected_region_pixels": 3,
+      "cad_component_bbox": [
+        1262,
+        894,
+        1263,
+        897
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil_value": 22,
+      "mask_pixel_count": 20258,
+      "largest_connected_region_pixels": 20258,
+      "cad_component_bbox": [
+        2589,
+        1883,
+        2762,
+        2042
+      ],
+      "projected_bbox": [
+        2589,
+        1883,
+        2762,
+        2042
+      ],
+      "hog_similarity": 0.8794,
+      "best_shape_distance": 0.4348,
+      "cad_area_fraction": 0.00573,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil_value": 23,
+      "mask_pixel_count": 24811,
+      "largest_connected_region_pixels": 24811,
+      "cad_component_bbox": [
+        2080,
+        1471,
+        2260,
+        1653
+      ],
+      "projected_bbox": [
+        2080,
+        1471,
+        2260,
+        1653
+      ],
+      "hog_similarity": 0.9023,
+      "best_shape_distance": 0.063,
+      "cad_area_fraction": 0.00702,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil_value": 24,
+      "mask_pixel_count": 30763,
+      "largest_connected_region_pixels": 30683,
+      "cad_component_bbox": [
+        2698,
+        931,
+        2916,
+        1124
+      ],
+      "projected_bbox": [
+        2698,
+        931,
+        2916,
+        1124
+      ],
+      "hog_similarity": 0.8786,
+      "best_shape_distance": 0.0057,
+      "cad_area_fraction": 0.00868,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil_value": 25,
+      "mask_pixel_count": 31493,
+      "largest_connected_region_pixels": 31493,
+      "cad_component_bbox": [
+        1450,
+        962,
+        1641,
+        1175
+      ],
+      "projected_bbox": [
+        1450,
+        962,
+        1641,
+        1175
+      ],
+      "hog_similarity": 0.8873,
+      "best_shape_distance": 0.7452,
+      "cad_area_fraction": 0.00891,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil_value": 26,
+      "mask_pixel_count": 20102,
+      "largest_connected_region_pixels": 20102,
+      "cad_component_bbox": [
+        1555,
+        1931,
+        1712,
+        2091
+      ],
+      "projected_bbox": [
+        1555,
+        1931,
+        1712,
+        2091
+      ],
+      "hog_similarity": 0.8903,
+      "best_shape_distance": 1.0972,
+      "cad_area_fraction": 0.00569,
+      "near_assembly_border": true,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil_value": 27,
+      "mask_pixel_count": 3107,
+      "largest_connected_region_pixels": 3107,
+      "cad_component_bbox": [
+        1244,
+        889,
+        1280,
+        1020
+      ],
+      "projected_bbox": [
+        1244,
+        889,
+        1280,
+        1020
+      ],
+      "hog_similarity": 0.7396,
+      "best_shape_distance": 2.1698,
+      "cad_area_fraction": 0.00088,
+      "near_assembly_border": true,
+      "status": "UNCERTAIN",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil_value": 28,
+      "mask_pixel_count": 18,
+      "largest_connected_region_pixels": 4,
+      "cad_component_bbox": [
+        2580,
+        659,
+        2584,
+        661
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil_value": 29,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil_value": 30,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil_value": 31,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil_value": 32,
+      "mask_pixel_count": 5565,
+      "largest_connected_region_pixels": 5565,
+      "cad_component_bbox": [
+        2494,
+        660,
+        2591,
+        724
+      ],
+      "projected_bbox": [
+        2494,
+        660,
+        2591,
+        724
+      ],
+      "hog_similarity": 0.7969,
+      "best_shape_distance": 0.2824,
+      "cad_area_fraction": 0.00157,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    }
+  ]
+}

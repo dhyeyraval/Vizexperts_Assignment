@@ -1,0 +1,512 @@
+{
+  "case": "TestCase2",
+  "physical_image": "BG_00.png",
+  "cad_bbox": [
+    504,
+    288,
+    2373,
+    1612
+  ],
+  "physical_bbox": [
+    504,
+    288,
+    2373,
+    1612
+  ],
+  "transform": null,
+  "alignment": "none; identical CAD and physical pixel coordinates assumed",
+  "summary": {
+    "PRESENT": 4,
+    "ABSENT": 2,
+    "UNCERTAIN": 2,
+    "UNLOCALIZED": 24
+  },
+  "thresholds": {
+    "hog_present": 0.85,
+    "shape_present_max_distance": 0.5,
+    "minimum_component_area_fraction": 0.0001,
+    "minimum_area_fraction_for_absence": 0.002,
+    "border_uncertainty_fraction": 0.03
+  },
+  "warning": "Prototype decisions only. This version assumes exact pixel alignment between CAD and physical images. Validate this assumption and thresholds on additional labelled assemblies.",
+  "components": [
+    {
+      "name": "Side cover 2",
+      "stencil_value": 1,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Side cover-1",
+      "stencil_value": 2,
+      "mask_pixel_count": 543870,
+      "largest_connected_region_pixels": 543870,
+      "cad_component_bbox": [
+        1038,
+        622,
+        1915,
+        1320
+      ],
+      "projected_bbox": [
+        1038,
+        622,
+        1915,
+        1320
+      ],
+      "hog_similarity": 0.887,
+      "best_shape_distance": null,
+      "cad_area_fraction": 0.21978,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Large_washer-2",
+      "stencil_value": 3,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Large_washer-3",
+      "stencil_value": 4,
+      "mask_pixel_count": 40,
+      "largest_connected_region_pixels": 10,
+      "cad_component_bbox": [
+        576,
+        1468,
+        586,
+        1469
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Large_washer-4",
+      "stencil_value": 5,
+      "mask_pixel_count": 37,
+      "largest_connected_region_pixels": 5,
+      "cad_component_bbox": [
+        504,
+        483,
+        505,
+        488
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Large_washer-5",
+      "stencil_value": 6,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Large_washer-1",
+      "stencil_value": 7,
+      "mask_pixel_count": 58,
+      "largest_connected_region_pixels": 11,
+      "cad_component_bbox": [
+        547,
+        1398,
+        548,
+        1409
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Small_Washer_2",
+      "stencil_value": 8,
+      "mask_pixel_count": 1513,
+      "largest_connected_region_pixels": 30,
+      "cad_component_bbox": [
+        1079,
+        1206,
+        1080,
+        1236
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Small_Washer_1",
+      "stencil_value": 9,
+      "mask_pixel_count": 1000,
+      "largest_connected_region_pixels": 32,
+      "cad_component_bbox": [
+        1072,
+        684,
+        1073,
+        716
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M10_5",
+      "stencil_value": 10,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M10_4",
+      "stencil_value": 11,
+      "mask_pixel_count": 24,
+      "largest_connected_region_pixels": 3,
+      "cad_component_bbox": [
+        547,
+        1409,
+        548,
+        1412
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M10_3",
+      "stencil_value": 12,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M10_2",
+      "stencil_value": 13,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M10_1",
+      "stencil_value": 14,
+      "mask_pixel_count": 60,
+      "largest_connected_region_pixels": 17,
+      "cad_component_bbox": [
+        504,
+        462,
+        505,
+        479
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M10_5",
+      "stencil_value": 15,
+      "mask_pixel_count": 4292,
+      "largest_connected_region_pixels": 4079,
+      "cad_component_bbox": [
+        548,
+        1332,
+        585,
+        1468
+      ],
+      "projected_bbox": [
+        548,
+        1332,
+        585,
+        1468
+      ],
+      "hog_similarity": 0.6711,
+      "best_shape_distance": 15.5997,
+      "cad_area_fraction": 0.00165,
+      "near_assembly_border": true,
+      "status": "UNCERTAIN",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Bolts_M10_4",
+      "stencil_value": 16,
+      "mask_pixel_count": 1746,
+      "largest_connected_region_pixels": 16,
+      "cad_component_bbox": [
+        1192,
+        686,
+        1193,
+        702
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M10_3",
+      "stencil_value": 17,
+      "mask_pixel_count": 787,
+      "largest_connected_region_pixels": 25,
+      "cad_component_bbox": [
+        1672,
+        1314,
+        1697,
+        1315
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M10_2",
+      "stencil_value": 18,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M10_1",
+      "stencil_value": 19,
+      "mask_pixel_count": 4752,
+      "largest_connected_region_pixels": 4715,
+      "cad_component_bbox": [
+        505,
+        413,
+        546,
+        560
+      ],
+      "projected_bbox": [
+        505,
+        413,
+        546,
+        560
+      ],
+      "hog_similarity": 0.729,
+      "best_shape_distance": 1.1444,
+      "cad_area_fraction": 0.00191,
+      "near_assembly_border": true,
+      "status": "UNCERTAIN",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Nuts_M8_6",
+      "stencil_value": 20,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M8_5",
+      "stencil_value": 21,
+      "mask_pixel_count": 66,
+      "largest_connected_region_pixels": 10,
+      "cad_component_bbox": [
+        1080,
+        1250,
+        1081,
+        1260
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M8_4",
+      "stencil_value": 22,
+      "mask_pixel_count": 122,
+      "largest_connected_region_pixels": 9,
+      "cad_component_bbox": [
+        1754,
+        1199,
+        1755,
+        1208
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M8_3",
+      "stencil_value": 23,
+      "mask_pixel_count": 129,
+      "largest_connected_region_pixels": 40,
+      "cad_component_bbox": [
+        1192,
+        702,
+        1193,
+        742
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M8_2",
+      "stencil_value": 24,
+      "mask_pixel_count": 2267,
+      "largest_connected_region_pixels": 26,
+      "cad_component_bbox": [
+        1796,
+        1313,
+        1822,
+        1314
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Nuts_M8_1",
+      "stencil_value": 25,
+      "mask_pixel_count": 30,
+      "largest_connected_region_pixels": 5,
+      "cad_component_bbox": [
+        540,
+        429,
+        541,
+        434
+      ],
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M8_6",
+      "stencil_value": 26,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M8_5",
+      "stencil_value": 27,
+      "mask_pixel_count": 0,
+      "largest_connected_region_pixels": 0,
+      "cad_component_bbox": null,
+      "status": "UNLOCALIZED",
+      "reason": "Mask has no sufficiently large connected component; not enough spatial evidence to inspect."
+    },
+    {
+      "name": "Bolts_M8_4",
+      "stencil_value": 28,
+      "mask_pixel_count": 11937,
+      "largest_connected_region_pixels": 11900,
+      "cad_component_bbox": [
+        1080,
+        1167,
+        1196,
+        1302
+      ],
+      "projected_bbox": [
+        1080,
+        1167,
+        1196,
+        1302
+      ],
+      "hog_similarity": 0.816,
+      "best_shape_distance": 0.3745,
+      "cad_area_fraction": 0.00481,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Bolts_M8_3",
+      "stencil_value": 29,
+      "mask_pixel_count": 11617,
+      "largest_connected_region_pixels": 11580,
+      "cad_component_bbox": [
+        1753,
+        1164,
+        1872,
+        1295
+      ],
+      "projected_bbox": [
+        1753,
+        1164,
+        1872,
+        1295
+      ],
+      "hog_similarity": 0.8305,
+      "best_shape_distance": 0.0637,
+      "cad_area_fraction": 0.00468,
+      "near_assembly_border": false,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Bolts_M8_2",
+      "stencil_value": 30,
+      "mask_pixel_count": 12172,
+      "largest_connected_region_pixels": 12172,
+      "cad_component_bbox": [
+        1073,
+        651,
+        1193,
+        787
+      ],
+      "projected_bbox": [
+        1073,
+        651,
+        1193,
+        787
+      ],
+      "hog_similarity": 0.8257,
+      "best_shape_distance": 4.4434,
+      "cad_area_fraction": 0.00492,
+      "near_assembly_border": false,
+      "status": "ABSENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Bolts_M8_1",
+      "stencil_value": 31,
+      "mask_pixel_count": 12333,
+      "largest_connected_region_pixels": 12333,
+      "cad_component_bbox": [
+        1766,
+        658,
+        1889,
+        792
+      ],
+      "projected_bbox": [
+        1766,
+        658,
+        1889,
+        792
+      ],
+      "hog_similarity": 0.7786,
+      "best_shape_distance": 4.3478,
+      "cad_area_fraction": 0.00498,
+      "near_assembly_border": false,
+      "status": "ABSENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    },
+    {
+      "name": "Box",
+      "stencil_value": 32,
+      "mask_pixel_count": 1683406,
+      "largest_connected_region_pixels": 1683406,
+      "cad_component_bbox": [
+        535,
+        288,
+        2372,
+        1612
+      ],
+      "projected_bbox": [
+        535,
+        288,
+        2372,
+        1612
+      ],
+      "hog_similarity": 0.833,
+      "best_shape_distance": 0.0088,
+      "cad_area_fraction": 0.68029,
+      "near_assembly_border": true,
+      "status": "PRESENT",
+      "decision_basis": "generic HOG appearance + contour shape; absence requires sufficient mask area and non-border visibility; provisional thresholds"
+    }
+  ]
+}
