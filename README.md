@@ -47,6 +47,17 @@ python main.py --case TestCase1
 python main.py --case TestCase2
 ```
 
+Cases are discovered from subfolders in `data/`, so a new case folder can be
+selected without changing the script:
+
+```bash
+python main.py --case TestCase3
+```
+
+Each case folder must contain `FG_00.png`, `Mask_00_00.bmp`, and `0000.json`.
+Physical images are discovered from files matching `BG_*.png`; `--case all`
+runs every matching image in every case folder.
+
 Run one image:
 
 ```bash

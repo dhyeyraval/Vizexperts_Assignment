@@ -285,25 +285,37 @@ def main():
     ap = argparse.ArgumentParser(
         description="component inspection."
     )
-    ap.add_argument("--case", choices=["TestCase1", "TestCase2", "all"],
-                    default="all")
+    ap.add_argument("--case", default="all")
     ap.add_argument("--image", default=None)
     ap.add_argument("--output", default=str(DEFAULT_OUT))
     args = ap.parse_args()
 
     out = Path(args.output)
     jobs = []
-    cases = ["TestCase1", "TestCase2"] if args.case == "all" else [args.case]
+    cases = sorted(path.name for path in DATA.iterdir() if path.is_dir())
+    if args.case != "all":
+        if args.case not in cases:
+            raise ValueError(
+                f"Unknown case {args.case!r}. Available cases: "
+                f"{', '.join(cases) if cases else '(none)'}"
+            )
+        cases = [args.case]
+    elif not cases:
+        raise ValueError(f"No case folders found in {DATA}")
+
     for case in cases:
+        folder = DATA / case
         if args.image:
             images = [args.image]
-        elif case == "TestCase1":
-            images = [
-                "BG_00.png", "BG_00_TestImage.png",
-                "BG_00_TestImage2.png", "BG_00_TestImage3.png"
-            ]
         else:
-            images = ["BG_00.png"]
+            images = sorted(
+                path.name for path in folder.glob("BG_*.png") if path.is_file()
+            )
+            if not images:
+                raise ValueError(
+                    f"{case}: no physical images found matching 'BG_*.png' "
+                    f"in {folder}"
+                )
         for image_name in images:
             jobs.append(inspect_one(case, image_name, out))
 
